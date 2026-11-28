@@ -3,10 +3,10 @@
   "name": "untitled-character",
   "kind": "character",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T15:50:38.064125+00:00",
-  "bundleCount": 12,
-  "fileCount": 454,
-  "totalBytes": 77646521,
+  "updatedAt": "2026-11-28T16:00:28.564565+00:00",
+  "bundleCount": 45,
+  "fileCount": 582,
+  "totalBytes": 158173611,
   "files": [
     {
       "path": "character_select/chr_tl_1.png",
@@ -2649,6 +2649,1030 @@
       "height": 530
     },
     {
+      "path": "motion/costume_setting/01_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/01_00",
+      "sha256": "942e1b38b517502617e0e34e01a539e58fe7c5bcf261836c63f2522bc36787fa",
+      "size": 34827,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/01_00/motion.json",
+      "bundleName": "character/motion/costume_setting/01_00",
+      "sha256": "244388845f34139d3aa2365762586988fb412df5ab9e038e5e2868f5a3260bc2",
+      "size": 1510536,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/01_00/face.json",
+      "bundleName": "character/motion/costume_setting/01_00",
+      "sha256": "d5f999cac89c51416eb4d6a65d0a5522598cdc98ae4bf8b790fc53fdd431ef88",
+      "size": 63909,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/01_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/01_00",
+      "sha256": "0b6bd1a0ff8f152f538221fe58eeec3c627d2b8ae440f545d8cd25f64999970f",
+      "size": 904728,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/02_00/face.json",
+      "bundleName": "character/motion/costume_setting/02_00",
+      "sha256": "d107ff3c9a970277dc569fc1eb89a0af46e01f847f2e1892765505d3bfe5876c",
+      "size": 81736,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/02_00/motion.json",
+      "bundleName": "character/motion/costume_setting/02_00",
+      "sha256": "17dadb38d4f6397a37ed77e535710bb004d5c62212223f3a27afb2c8317cd896",
+      "size": 2115348,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/02_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/02_00",
+      "sha256": "db081a4c4942fb2d26ba4cc96a952deaa779067826cb186e8353166552d08a1a",
+      "size": 31069,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/02_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/02_00",
+      "sha256": "acc369befb2fc8385025dc6eea86932c5fefe1a65a46bdfcfda7f65c4ab17947",
+      "size": 689689,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/03_00/motion.json",
+      "bundleName": "character/motion/costume_setting/03_00",
+      "sha256": "c746e59a3ab3ede5a4b8755535cb5a76085c6649e6ab43087e5743b338bee31a",
+      "size": 1504289,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/03_00/face.json",
+      "bundleName": "character/motion/costume_setting/03_00",
+      "sha256": "dbd6d9468416a8905e825e18c042f3eb254d751ef1cbe8daa3d5c2f84099b302",
+      "size": 70422,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/03_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/03_00",
+      "sha256": "11ebc2abec17627dad19a526e32e16c00647588888876adfac0aae24109b7a1a",
+      "size": 975827,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/03_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/03_00",
+      "sha256": "a15b4b4ec4d8590158627b988b5d3bef0abc00cf15dd4c8281ae001bb927dd33",
+      "size": 35031,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/04_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/04_00",
+      "sha256": "c96348036abeabbf51100ce125bdee100281f59828dd65b29ac035011ea2fa20",
+      "size": 30558,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/04_00/motion.json",
+      "bundleName": "character/motion/costume_setting/04_00",
+      "sha256": "755af2b6ae11c537bd1bbce33d8c5477b9509c75a85f6a131f21fe56c27ba3e8",
+      "size": 1570372,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/04_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/04_00",
+      "sha256": "4a18b81379507804228337a915fb65f8e183194281cedd340679b57e51a015a0",
+      "size": 760829,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/04_00/face.json",
+      "bundleName": "character/motion/costume_setting/04_00",
+      "sha256": "c946177c947f79d818c819b6209de97b271000f0cf0d19c9f4abb87de91185c5",
+      "size": 62965,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/05_00/face.json",
+      "bundleName": "character/motion/costume_setting/05_00",
+      "sha256": "79c948a0547c73a7a333f3701085993a26f4470d5634b81c0cfd7e38537d9c42",
+      "size": 86217,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/05_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/05_00",
+      "sha256": "2227382fdc230add0674c1fe6c6d73136f5816254c23b58b3f9d0cd1261ce8d6",
+      "size": 37715,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/05_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/05_00",
+      "sha256": "2d6b83f554146ba0f4cf4c4af4aae93a1078436ce2f060f55c5803605ec08e9b",
+      "size": 254836,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/05_00/motion.json",
+      "bundleName": "character/motion/costume_setting/05_00",
+      "sha256": "c8b14026c8dcfb873486a10f4fbba35b49ca3495fcdd2320c471909bb9cc853c",
+      "size": 1565717,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/06_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/06_00",
+      "sha256": "db8089da24ae159937e7743810d42d24fff863f0c90c0fdfe42f1fdad4705e3b",
+      "size": 787761,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/06_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/06_00",
+      "sha256": "cbf54c6b8d1abcfcf926b466b0a6aaf176ae9640979c1a828583e6733746f562",
+      "size": 44657,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/06_00/face.json",
+      "bundleName": "character/motion/costume_setting/06_00",
+      "sha256": "328b3cf98023ac38859b523ee33b7fcec0a38b03529990ea80d8cfeaa1e090cf",
+      "size": 102874,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/06_00/motion.json",
+      "bundleName": "character/motion/costume_setting/06_00",
+      "sha256": "dd29c05e7d6981a31bd338ea40ed0fa469b0f9a099dfc448b68eeaa4d5b843b4",
+      "size": 1865036,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/07_00/face.json",
+      "bundleName": "character/motion/costume_setting/07_00",
+      "sha256": "9403bf0b7c49466753c0ed5ba83ea6da685be181072ee7cf110e6525a74c4c10",
+      "size": 83099,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/07_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/07_00",
+      "sha256": "d23184529d70056adfe67e32c384f093702336dacba701449d2b9f78aa0c1fe2",
+      "size": 30793,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/07_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/07_00",
+      "sha256": "96befc3063af7e989d8ffd494ddc6e8c62eb5421618ab767a49cee372f762cf2",
+      "size": 675207,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/07_00/motion.json",
+      "bundleName": "character/motion/costume_setting/07_00",
+      "sha256": "36badc4a08ff8b35d49a0a04d3ee6aab14501b7884d5fbf94221c33f70231af8",
+      "size": 1593962,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/08_00/motion.json",
+      "bundleName": "character/motion/costume_setting/08_00",
+      "sha256": "021a1b353f8a6368c74a76a3b54440951742bfb112c9768450c4c8879036e9de",
+      "size": 2127926,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/08_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/08_00",
+      "sha256": "80a59e7b8a896383e53e045f18c1b0af7d041a34388746d531fd24609f2ed54a",
+      "size": 28169,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/08_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/08_00",
+      "sha256": "52d6ec32f3cfa3c8fdc1203b7efe75710ac54add2299f289801a3ad4f0215f1d",
+      "size": 764444,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/08_00/face.json",
+      "bundleName": "character/motion/costume_setting/08_00",
+      "sha256": "e2d183a5b29275d57b6ea21abcd5b550c7fe5c8bd2eefdeb42152c017c64736f",
+      "size": 56526,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/09_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/09_00",
+      "sha256": "fcfa1cebef0a10610079908af3ec724f3daeae538d4f1e8da615d50c26619bb1",
+      "size": 629161,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/09_00/face.json",
+      "bundleName": "character/motion/costume_setting/09_00",
+      "sha256": "b350a33f5f2749bd8ef47e1c8b18bcbcf758fda3bf46306710fe86cce4b55600",
+      "size": 94259,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/09_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/09_00",
+      "sha256": "dccb76e4c829b08f88f77d8af8ef58008aeb6f668f8fb0eec45fc95892343907",
+      "size": 33258,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/09_00/motion.json",
+      "bundleName": "character/motion/costume_setting/09_00",
+      "sha256": "efdb9aaac304d5c0e9c011c46fd4a6f340da21e6c35184e2e3a8c4d3d4118a45",
+      "size": 1865191,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/10_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/10_00",
+      "sha256": "4473b4a017d595b61c5a17886337c3d76f3b179bb3e0a4a483b63a4eb6fcdc9e",
+      "size": 38908,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/10_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/10_00",
+      "sha256": "a84b74b1464a3082c367cab54378c4d84475e8d8d946ffa51f2acec52f3d40ed",
+      "size": 967706,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/10_00/face.json",
+      "bundleName": "character/motion/costume_setting/10_00",
+      "sha256": "b2c62da2fb9bbcbc8aad9e3dd5c44841abc21284a5f256929a674c683b966e9c",
+      "size": 81645,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/10_00/motion.json",
+      "bundleName": "character/motion/costume_setting/10_00",
+      "sha256": "44c4479ba1d9f583fcb22a41ed5e7b59f4e30028c5d443aedb5b20de36f737b4",
+      "size": 1977470,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/11_00/face.json",
+      "bundleName": "character/motion/costume_setting/11_00",
+      "sha256": "a01a74fc1aa7f439452a3c0d1061dd21bbdf55e03c64755901b93072c42bed59",
+      "size": 70862,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/11_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/11_00",
+      "sha256": "adecedac35477c3a67f21817019eda00f2a971e7f5037552be417e0a19dbf563",
+      "size": 36463,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/11_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/11_00",
+      "sha256": "95482aa3a85ac77cfb95a6e955ef09ca18c2ac97eb43e376a8a6c950bf073df5",
+      "size": 770400,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/11_00/motion.json",
+      "bundleName": "character/motion/costume_setting/11_00",
+      "sha256": "84401648fa2a59ecddc3cf20ad9647e2da8bfddf80d59a09e1834795461e3582",
+      "size": 1526434,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/12_00/motion.json",
+      "bundleName": "character/motion/costume_setting/12_00",
+      "sha256": "0680d0199c444a75e4706302077e9ed115994194ac1b10f41b1ed119d2256b6f",
+      "size": 1287662,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/12_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/12_00",
+      "sha256": "0f3a3f061c028a1507c73a042866250448cd5074b6f8670f8e4d936d9b0a7148",
+      "size": 813581,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/12_00/face.json",
+      "bundleName": "character/motion/costume_setting/12_00",
+      "sha256": "f40b9325c6e01e2d2535b075ef42e5e16e4e580673ed1ed6f0f9c94fe1eee96a",
+      "size": 49514,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/12_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/12_00",
+      "sha256": "b145fd3c00e735f8fa04e9dcbc285babd5b81e865134f44c5d064f82b5acdb92",
+      "size": 31519,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/13_00/face.json",
+      "bundleName": "character/motion/costume_setting/13_00",
+      "sha256": "8fe44a6a48542d24f764aa0fd0f84077a67ea512aecc12593196a96f522d432c",
+      "size": 57425,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/13_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/13_00",
+      "sha256": "6a0ac999639b9998e8027ff630546cd1fea82b6c07daa601b824e6188cb86c47",
+      "size": 32382,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/13_00/motion.json",
+      "bundleName": "character/motion/costume_setting/13_00",
+      "sha256": "c5010c2ad4d92efab428cec502331e37574cb9c1ad90e40b5e344ad42c9e11a4",
+      "size": 1697773,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/13_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/13_00",
+      "sha256": "06c271b5d98168717657fa5f95ce426a37f47b9c5fb5ce95b508daa98230bb0f",
+      "size": 686583,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/14_00/motion.json",
+      "bundleName": "character/motion/costume_setting/14_00",
+      "sha256": "6a2ad48b5368fccf5e2001412843c7d450853a3b10691ec8234d4b4b6933acaf",
+      "size": 1976333,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/14_00/face.json",
+      "bundleName": "character/motion/costume_setting/14_00",
+      "sha256": "9d81a1516c141e2e43b8e57124ed12edbf8ea9d4ffc0664237800cda252995d7",
+      "size": 78074,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/14_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/14_00",
+      "sha256": "c52586b1e77f80e141f20075558fe4bd9c58925586be0b8086d9d6d7261a13e2",
+      "size": 322303,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/14_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/14_00",
+      "sha256": "d81f93d7b90a56507932ab4ca0bee9147d18013073e7f298453b6a5b3c64bc42",
+      "size": 38244,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/15_00/face.json",
+      "bundleName": "character/motion/costume_setting/15_00",
+      "sha256": "83b46dd8677aa2f8a301555e7f79440cc9592ac7c1692ef6e796bede497010ca",
+      "size": 84813,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/15_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/15_00",
+      "sha256": "5b4aeadbb4400d2e1c11525e3119677e95a93ab717bd329f8f0bf43281a287f3",
+      "size": 1031234,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/15_00/motion.json",
+      "bundleName": "character/motion/costume_setting/15_00",
+      "sha256": "20defae5d5825cf79c1880738125c6845a9be9a1fd86a53748d6a370d36b7599",
+      "size": 1904717,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/15_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/15_00",
+      "sha256": "b79276211bba73f41f43fefdedf60e3ea625f5598ed1309e85a05fef4d008c39",
+      "size": 58316,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/16_00/motion.json",
+      "bundleName": "character/motion/costume_setting/16_00",
+      "sha256": "fa866a8ee7eab119a9818bc66539b2594c521b5209a0fda0d61222f1c4129df9",
+      "size": 1388205,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/16_00/face.json",
+      "bundleName": "character/motion/costume_setting/16_00",
+      "sha256": "9e4f7b8719daff9a58ab56f5f90f06e37d79625b52c12861556c46f98d42a7ef",
+      "size": 82039,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/16_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/16_00",
+      "sha256": "acc730975d99dda966bc9bddbcb927caf2484dca6aa8fe4d2ff50df649cbe97c",
+      "size": 37668,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/16_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/16_00",
+      "sha256": "2f8501e4f709749eeb46ffc327a8265c57a4392b3ea7460f365a5a1c0ce3dab0",
+      "size": 220171,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/17_00/motion.json",
+      "bundleName": "character/motion/costume_setting/17_00",
+      "sha256": "87b1555713abf00d1844b7d22c14a89afd08c1fa30221c2bdc84659fe0c5797f",
+      "size": 1448776,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/17_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/17_00",
+      "sha256": "93a233232089b79112ed0033ddbb6ce08335971edd71db1d39e3688f9d1910c8",
+      "size": 50523,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/17_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/17_00",
+      "sha256": "b270af6005dae95d40306364ce5f53f0cb10947c27c6ce52a0cb7480bea5519d",
+      "size": 892741,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/17_00/face.json",
+      "bundleName": "character/motion/costume_setting/17_00",
+      "sha256": "f80c77a0daa132b452b8c2733b51d051bd155124272de8aa7f0d959ee9457f28",
+      "size": 90801,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/18_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/18_00",
+      "sha256": "d0632b8d069e19886e666334247ae0ad6ea500c96d2ad9e70a97ad7aad58713b",
+      "size": 27418,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/18_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/18_00",
+      "sha256": "934ab240c3ac1947fbe41340c98d02497b0902617681a3b59ecceb209294b6d7",
+      "size": 239382,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/18_00/face.json",
+      "bundleName": "character/motion/costume_setting/18_00",
+      "sha256": "e86e70df82f720c3044a4627b54703ed2f4ea0abc1be3c18796b2bd0c2f7b379",
+      "size": 47674,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/18_00/motion.json",
+      "bundleName": "character/motion/costume_setting/18_00",
+      "sha256": "66b89eaae738109fc829be832e442d73ad14ec4e72f2dc689976af5ceb016ca3",
+      "size": 1476546,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/19_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/19_00",
+      "sha256": "9d5f396b9d44f037411415f733c2dccf31fabbeb7fbc05e3bd6d49086fb191f1",
+      "size": 817425,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/19_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/19_00",
+      "sha256": "21633c0b05ddf8aa11d4a08e17b632f99df81a478c478a3fefb526e82d965f10",
+      "size": 31880,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/19_00/face.json",
+      "bundleName": "character/motion/costume_setting/19_00",
+      "sha256": "f005c9281b0ae9320c925a90838687b4feaaec5e357f5fcd30f3382e409dc31a",
+      "size": 75666,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/19_00/motion.json",
+      "bundleName": "character/motion/costume_setting/19_00",
+      "sha256": "5157dba6490f171ddae565cd7d2d4f97f2362104eb59c7cf84e67f542467f7b1",
+      "size": 1886592,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/20_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/20_00",
+      "sha256": "83ddd94f778ceef2f316d1ded4e47d78d61c8c5afdcc9f23e5f6dfe10a293be1",
+      "size": 38732,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/20_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/20_00",
+      "sha256": "a15438b60c372a3828743522c2ee25ff4216acf4dc6b09115c20636804beb9ef",
+      "size": 621721,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/20_00/face.json",
+      "bundleName": "character/motion/costume_setting/20_00",
+      "sha256": "aa02b227154c8a845031da26687dfc0b246e71d1089f4c19174d8362c9b64226",
+      "size": 68869,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/20_00/motion.json",
+      "bundleName": "character/motion/costume_setting/20_00",
+      "sha256": "fe9783ccae654cd5dcd69bf50a9c1e8575e3539265e6444528ac8d325b8657cf",
+      "size": 1646181,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/21_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/21_00",
+      "sha256": "494b7cb14f7f9d492918b8ea1491c3226718669fdae273372a7c432f2127a26b",
+      "size": 1295899,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/21_00/motion.json",
+      "bundleName": "character/motion/costume_setting/21_00",
+      "sha256": "f14e3734224f4b48bf4bb5f86fc69fecfc91fcebd4f7c829f7633e13a7f81c8f",
+      "size": 2157699,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/21_00/face.json",
+      "bundleName": "character/motion/costume_setting/21_00",
+      "sha256": "29624f2cfb515f902445db2aa9cddf0d35b8d97be9cec671058f072604a072b9",
+      "size": 101956,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/21_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/21_00",
+      "sha256": "8dddc247b8526eba93d4ceb633754eaf71aac4d1c2136f15518b4eb0eddbe17b",
+      "size": 52853,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/22_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/22_00",
+      "sha256": "d45e30d5cb36cfda5325b530aa04c45d0987ac6eddf414fe53f1c7442bed3c79",
+      "size": 937556,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/22_00/face.json",
+      "bundleName": "character/motion/costume_setting/22_00",
+      "sha256": "0ab9ccd89f538b34497f4273384067103d306030ec2cec1870da4adf57965edb",
+      "size": 114734,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/22_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/22_00",
+      "sha256": "d0e7e54d8e96cb7016b8a6fcfddeec6092e1e2b42ded0b35a98d1a619c401e78",
+      "size": 54303,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/22_00/motion.json",
+      "bundleName": "character/motion/costume_setting/22_00",
+      "sha256": "c3b428ce747c0ba0f9d1675c05362328e349e4202e7aa97fb8b2e0032145227e",
+      "size": 2180376,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/23_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/23_00",
+      "sha256": "6eaf464143443fc783b87bfddd8776c942582e590c34e1f33eab2ef8cc5b01e0",
+      "size": 50645,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/23_00/motion.json",
+      "bundleName": "character/motion/costume_setting/23_00",
+      "sha256": "36b42b5bd5e083b6aead2a9dd4ed0f70550593e33bf3f3dd1fa40500a6497f65",
+      "size": 1634622,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/23_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/23_00",
+      "sha256": "a70544e17b954e02c66a92a03830fcbb4f302c6c0cd8e8aac3dcba3b42cf43f2",
+      "size": 852052,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/23_00/face.json",
+      "bundleName": "character/motion/costume_setting/23_00",
+      "sha256": "9f637f0c3b15f88889c2da5326be58ac9e98b813e9adcf1e6e7ba4f4c5f45f8b",
+      "size": 94197,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/24_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/24_00",
+      "sha256": "fc43828a867e8a51fb6a19d4d34b00b482ec2517d1eef38c10532041e71dd7f3",
+      "size": 60199,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/24_00/motion.json",
+      "bundleName": "character/motion/costume_setting/24_00",
+      "sha256": "c2e17d7d74a1048385a2adc218cf6eb5b5e72464d9ac181af4d705250c1c611f",
+      "size": 2232922,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/24_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/24_00",
+      "sha256": "8ee212256eeb5330f0f90fd6a1d712d2bd7f0f056b3ecde919ec9583d08b31b6",
+      "size": 805691,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/24_00/face.json",
+      "bundleName": "character/motion/costume_setting/24_00",
+      "sha256": "8867ae725d412be4a0b485b69621f197f159601df829c7bdbff580a6cc99eaaf",
+      "size": 85305,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/25_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/25_00",
+      "sha256": "2fccb26f669a6e0520979ec82fc3aff54b85c6de32a520062be08c8c09d72d2d",
+      "size": 43021,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/25_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/25_00",
+      "sha256": "1a30412ff044e05361687680fddcd121a8e238402e8f52181ac4d73da82c7c4c",
+      "size": 610529,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/25_00/motion.json",
+      "bundleName": "character/motion/costume_setting/25_00",
+      "sha256": "7c241d8b6bcd50e7351b9ab745a22dc790e61f811e4c91b25ac4067dc4d14924",
+      "size": 1833535,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/25_00/face.json",
+      "bundleName": "character/motion/costume_setting/25_00",
+      "sha256": "6cb9f43805b78abbb850115bcfe44d32c0b3c6930de97a07dd930916bfc0c8b5",
+      "size": 118747,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/26_00/motion.json",
+      "bundleName": "character/motion/costume_setting/26_00",
+      "sha256": "df3c25f823f2474b3257317419ed2129353b93ec10eda7c12d62749264869f79",
+      "size": 1188693,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/26_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/26_00",
+      "sha256": "9c75e5f4db0b2d9e138ea85a2de4d763f4e3dc5c0ccadb5cc3b60afd2d3de264",
+      "size": 515373,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/26_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/26_00",
+      "sha256": "300523c8041850b5a4ee62eb2c2aab4abb79c8ae0469ced2f3fc80158a13402c",
+      "size": 54054,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/26_00/face.json",
+      "bundleName": "character/motion/costume_setting/26_00",
+      "sha256": "b5f57913747bd43f9d55da3f98d9e627e450b3bf19520051723adf731c8838ab",
+      "size": 99355,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/27_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/27_00",
+      "sha256": "3a10c322e212aa1cc2a6f4e8abc2f80d6569fd02a8f2f8213aa8662a7621102e",
+      "size": 53761,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/27_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/27_00",
+      "sha256": "a213943604951b318e2ad937c70aa119e3a2826ab8ea8f0346a750ccfc101110",
+      "size": 716100,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/27_00/motion.json",
+      "bundleName": "character/motion/costume_setting/27_00",
+      "sha256": "d6b0ed2f6ceb6e285bd34793cd614287a54cc367e9b9dac749959c8d935f1bf8",
+      "size": 1422024,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/27_00/face.json",
+      "bundleName": "character/motion/costume_setting/27_00",
+      "sha256": "1e94abf29080f8ad1b9a8dad895fbad66574c5dc972c3f6db4fa0bb671bbf251",
+      "size": 103218,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/28_00/face.json",
+      "bundleName": "character/motion/costume_setting/28_00",
+      "sha256": "a9928183488daa54791c598b9787496691667697bde33090131090d14397d3de",
+      "size": 124539,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/28_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/28_00",
+      "sha256": "9f4137967177100ea022e333da0bc53acf792d3574e82f6e78eb750a35842951",
+      "size": 53200,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/28_00/motion.json",
+      "bundleName": "character/motion/costume_setting/28_00",
+      "sha256": "509130aea1bdb2ca575aa21f37c2072674a81e8598609436267daae5d9447131",
+      "size": 2107449,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/28_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/28_00",
+      "sha256": "2aa07b5275df0265ff3bb45aac115078d731f3c2f1096400f03a3631a98a849f",
+      "size": 631558,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/29_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/29_00",
+      "sha256": "d9f2fb6d2dd29a8e641a21d3d75a0bd7425e2765668d4a2370e8d53166f31fd1",
+      "size": 54071,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/29_00/face.json",
+      "bundleName": "character/motion/costume_setting/29_00",
+      "sha256": "eb1ef5894773cc9c869ce02104581fa992f4b1df5f82fc8db28f2926d5d8dc6e",
+      "size": 101069,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/29_00/motion.json",
+      "bundleName": "character/motion/costume_setting/29_00",
+      "sha256": "516c97e40eb910cc441f74733b4698ba89e8363521b8911024db2e4b1ed5e020",
+      "size": 1319248,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/29_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/29_00",
+      "sha256": "be3aedd61627f1328c99b2f9f931642eac9f71314e30fc93a19b21ff3bb7844a",
+      "size": 675101,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/30_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/30_00",
+      "sha256": "f48405ba1187c4e0f3678aae7fa8235b0274d9ec82c41d25d77876eb93c613be",
+      "size": 49170,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/30_00/face.json",
+      "bundleName": "character/motion/costume_setting/30_00",
+      "sha256": "1430c756b7dbc88ac82ad3f31a6203d8986bb3d1477742abeafd5d06c6ae6e87",
+      "size": 116641,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/30_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/30_00",
+      "sha256": "a3d1d37c66099027732b35db7fe26e144dc36d7fd14cbf1fde4d7371c22f6123",
+      "size": 575900,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/30_00/motion.json",
+      "bundleName": "character/motion/costume_setting/30_00",
+      "sha256": "7baf8c2e5313fa3b10b2381a032c246c370c443fa73d45ac05891e981a9a5ac7",
+      "size": 1953321,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/31_00/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/31_00",
+      "sha256": "9dd67633c6e926dc4c60919e99f6a7a2fd3d6f1992ec0d444ef26a2f0da28898",
+      "size": 891137,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/31_00/motion.json",
+      "bundleName": "character/motion/costume_setting/31_00",
+      "sha256": "51cf0f41b9c7ec6301f01456323dffe422b17b924602ed1a3b7a1203bbf7ff5a",
+      "size": 1529833,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/31_00/face.json",
+      "bundleName": "character/motion/costume_setting/31_00",
+      "sha256": "68d3b3ea4a5e8ae250a84a367db8c55c13d154c08d583f4f317eb682b4a26e79",
+      "size": 75218,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/31_00/face_loop.json",
+      "bundleName": "character/motion/costume_setting/31_00",
+      "sha256": "aa7e939b6f741170b5dc069a56f87bae7907af3e698b245c91acc2413e2cd3d9",
+      "size": 47790,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/ladies/face_loop.json",
+      "bundleName": "character/motion/costume_setting/ladies",
+      "sha256": "aaefb5756844b5b1e595e46925d629971de59723d3412b4cfe52907c326b12f5",
+      "size": 49852,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/ladies/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/ladies",
+      "sha256": "22da98fd2b473ff242ea74e62bf59238a2dbb586909762479ee0482ea828dfa0",
+      "size": 338422,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/mens/motion_loop.json",
+      "bundleName": "character/motion/costume_setting/mens",
+      "sha256": "f6a3e9ab5ff237e109cced0cf70d980e2cdf6752fe1da91ad8053b69556b9113",
+      "size": 338408,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "motion/costume_setting/mens/face_loop.json",
+      "bundleName": "character/motion/costume_setting/mens",
+      "sha256": "2c46246f2d85b6392d12d89a6c8928f2ffdce9ab33d0e6c42214b865f878d7fc",
+      "size": 47430,
+      "width": null,
+      "height": null
+    },
+    {
       "path": "name_alphabet/chr_name_line_23.png",
       "bundleName": "character/name_alphabet",
       "sha256": "414b8050097529c58a75e074836460a3b6db358ff3e90a60dd934568a3505bb3",
@@ -3691,6 +4715,204 @@
       "size": 412871
     },
     {
+      "path": "bundles/character/motion/costume_setting/01_00",
+      "bundleName": "character/motion/costume_setting/01_00",
+      "sha256": "c58edbd28de8b2533cbafa4ada8b2cb44d5909474ac5e969763b2ce81387d574",
+      "size": 280849
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/02_00",
+      "bundleName": "character/motion/costume_setting/02_00",
+      "sha256": "f244aaff3bd38a02d9a58f6a37616ac919e3c32d4942741f58446ccf130e49db",
+      "size": 320018
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/03_00",
+      "bundleName": "character/motion/costume_setting/03_00",
+      "sha256": "5adffe56a17e2062760e60363864e2cc15653eb7dfb9e2552ed007c71179f355",
+      "size": 293158
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/04_00",
+      "bundleName": "character/motion/costume_setting/04_00",
+      "sha256": "3ef2ff98b37376f755112c0b4d1934089f82aecd74fa4f48616137e1fbe60a76",
+      "size": 264000
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/05_00",
+      "bundleName": "character/motion/costume_setting/05_00",
+      "sha256": "8117641c208fe481b98bf90627a1d9c04773e12dd73f1146e619c50514a815d1",
+      "size": 222227
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/06_00",
+      "bundleName": "character/motion/costume_setting/06_00",
+      "sha256": "4a918208214f2d0a2b3a657465ff0328f1ec22efc78107aa81fb98d981db198c",
+      "size": 323754
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/07_00",
+      "bundleName": "character/motion/costume_setting/07_00",
+      "sha256": "36ef5708c5a5676cd36db34423334d41e9a1b0871440cf3c594cba1277417c29",
+      "size": 261267
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/08_00",
+      "bundleName": "character/motion/costume_setting/08_00",
+      "sha256": "5195bab5afeed66554e1c8ce864fd95acab469ab16414144a438f15f83a3bc99",
+      "size": 343209
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/09_00",
+      "bundleName": "character/motion/costume_setting/09_00",
+      "sha256": "8ec45fe729bfde6004a5022c13514d1134a331ea468e3e9b4b1604253ee8f1c0",
+      "size": 291029
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/10_00",
+      "bundleName": "character/motion/costume_setting/10_00",
+      "sha256": "7246e740e8a3c9a53b810c3bec47cad45ebca1f30217de6f8907cdad0342e691",
+      "size": 348419
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/11_00",
+      "bundleName": "character/motion/costume_setting/11_00",
+      "sha256": "7471172e659e115fba96d969f98f50fd0787ede1d309211c4ea3db262701d888",
+      "size": 272381
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/12_00",
+      "bundleName": "character/motion/costume_setting/12_00",
+      "sha256": "3f1f69d3c992c9d83d8086eb4a806d4aa1b8d547481ce88fd67d54e898a14166",
+      "size": 241850
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/13_00",
+      "bundleName": "character/motion/costume_setting/13_00",
+      "sha256": "ae032ac1dfd5f7fcfd25125cc575104acf65eccc74237b17e4c4ed0c1aeded71",
+      "size": 274002
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/14_00",
+      "bundleName": "character/motion/costume_setting/14_00",
+      "sha256": "58d6eae19889fb6f5779440ea81ae67f3bfa38de4a8ec20e51fa92c523285ae8",
+      "size": 271090
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/15_00",
+      "bundleName": "character/motion/costume_setting/15_00",
+      "sha256": "ad08ba6a5cad7003c2eeff6af4e6cbf32934f68b6e89ba85370ac78ac8f174db",
+      "size": 349823
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/16_00",
+      "bundleName": "character/motion/costume_setting/16_00",
+      "sha256": "8a6c7aaffea6d2f1938177a17eb6b349c46b95f5b6e38c4a93aa34d818db5905",
+      "size": 193940
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/17_00",
+      "bundleName": "character/motion/costume_setting/17_00",
+      "sha256": "9089151812f1b362b0fe9dad4152ff6ec879f0d75aa24b9e2099d2ba0869be53",
+      "size": 265820
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/18_00",
+      "bundleName": "character/motion/costume_setting/18_00",
+      "sha256": "61c804fa957577791c7e5bc1b768c1ac970ab23aff13e85b4d5ed798d529165a",
+      "size": 202590
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/19_00",
+      "bundleName": "character/motion/costume_setting/19_00",
+      "sha256": "79a9bab34edbdd43e0498639ca11a138ce2d41d037e49b8f0aa1e6b36cf66b8e",
+      "size": 322310
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/20_00",
+      "bundleName": "character/motion/costume_setting/20_00",
+      "sha256": "ac2025b0e220cba66aeaec31a73acc6db16204cd42403f5ef8ff04e93bb74a47",
+      "size": 273579
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/21_00",
+      "bundleName": "character/motion/costume_setting/21_00",
+      "sha256": "933aa60e86cc5a27035d2a1d6508cfb449fdc1cd4293df5c6b21c3f6c5a12fd6",
+      "size": 398697
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/22_00",
+      "bundleName": "character/motion/costume_setting/22_00",
+      "sha256": "0bc2bc1811840a461f6e950ff69309aa71076e34710ca7464519f68bafbbf18d",
+      "size": 338597
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/23_00",
+      "bundleName": "character/motion/costume_setting/23_00",
+      "sha256": "68c511425f8f3bcb4b078447dec371418ae02feb3151e23e6caec090291727f1",
+      "size": 289493
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/24_00",
+      "bundleName": "character/motion/costume_setting/24_00",
+      "sha256": "a2981d5d8bddb60483db4b99c0d4a55bc7cfdc3f33bcc9da7db9421b2b45f7c4",
+      "size": 344278
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/25_00",
+      "bundleName": "character/motion/costume_setting/25_00",
+      "sha256": "549e404eb62377ce17f6e55b7984c751fb5734d8f0334f28927f2f381755ef46",
+      "size": 292429
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/26_00",
+      "bundleName": "character/motion/costume_setting/26_00",
+      "sha256": "1ea2c36a3333a9ba21393110b28b659684df1f2cb341d71a3760367ac8652321",
+      "size": 193965
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/27_00",
+      "bundleName": "character/motion/costume_setting/27_00",
+      "sha256": "03a7d7e912b48c840da2ecdaaa67c37904586a22e69a21e8cd69b74fdbc6e1fb",
+      "size": 244278
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/28_00",
+      "bundleName": "character/motion/costume_setting/28_00",
+      "sha256": "52ff7b9ac9269b0e65b5e3363e9adf7eff47dca108d25a81e8adcfed4ef0593e",
+      "size": 325109
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/29_00",
+      "bundleName": "character/motion/costume_setting/29_00",
+      "sha256": "8a20f47134cdb0bb1b670ab42b7a0370f24624300f0c841535bc48affed25d7f",
+      "size": 233616
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/30_00",
+      "bundleName": "character/motion/costume_setting/30_00",
+      "sha256": "42bcd816a1aa503ad97d73f9085b46cf6d5907998860a2ed13c8448b654ccea2",
+      "size": 293781
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/31_00",
+      "bundleName": "character/motion/costume_setting/31_00",
+      "sha256": "a00837dd7bac5683e3be6c224bb8926b021664926f354ffe18c4e307d3ff7be3",
+      "size": 269302
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/ladies",
+      "bundleName": "character/motion/costume_setting/ladies",
+      "sha256": "d20e2d25626840254a625a1cfd5c198e43706427261a09a1926962a3ddb6ecb3",
+      "size": 30066
+    },
+    {
+      "path": "bundles/character/motion/costume_setting/mens",
+      "bundleName": "character/motion/costume_setting/mens",
+      "sha256": "679698e0f6b4b6b4c6724f7bd825bf8690bfc193a1b8c553749eecec73724455",
+      "size": 39472
+    },
+    {
       "path": "bundles/character/name_alphabet",
       "bundleName": "character/name_alphabet",
       "sha256": "f85fa9cd45350c6a69b224eaf97649c9b8698d1444df2127249934314fd0ebab",
@@ -3715,5 +4937,5 @@
       "size": 7262496
     }
   ],
-  "bundleBytes": 14033548
+  "bundleBytes": 22941946
 }
