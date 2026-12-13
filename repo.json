@@ -114,5 +114,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-character/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-character/",
-  "status": "partial"
+  "status": "ready"
 }
